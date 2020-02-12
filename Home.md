@@ -3,4 +3,4 @@
 **Pipeline steps:**
 
 
-![](/sites/default/files/files/public/workflows/HaplotypeCaller_workflow.png)
+![](https://www.hpc.kaust.edu.sa/sites/default/files/files/public/workflows/HaplotypeCaller_workflow.png)
